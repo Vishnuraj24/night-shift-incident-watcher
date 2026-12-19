@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <RestoreOffline>true</RestoreOffline>
+  </PropertyGroup>
+</Project>

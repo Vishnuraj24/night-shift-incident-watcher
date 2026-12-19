@@ -1,0 +1,6 @@
+@WatcherApi_HostAddress = http://localhost:5208
+
+GET {{WatcherApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
